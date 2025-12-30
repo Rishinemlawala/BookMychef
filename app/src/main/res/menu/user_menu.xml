@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:title="Home"
+        android:icon="@mipmap/home"
+        android:id="@+id/UserHome"/>
+
+    <item
+        android:title="Category"
+        android:icon="@mipmap/categories"
+        android:id="@+id/UserCategory"/>
+
+    <item
+        android:title="Cart"
+        android:icon="@mipmap/cart"
+        android:id="@+id/UserCart"/>
+
+    <item
+        android:title="Profile"
+        android:icon="@mipmap/user"
+        android:id="@+id/UserProfile"/>
+
+</menu>

@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "157812039313",
+    "firebase_url": "https://fir-b0823-default-rtdb.firebaseio.com",
+    "project_id": "fir-b0823",
+    "storage_bucket": "fir-b0823.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:157812039313:android:4d7b7e452705beed1ca930",
+        "android_client_info": {
+          "package_name": "com.example.minorproject1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9NKEl1OaJwJY3cXXNvrpiHEFmoL0PYhI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
